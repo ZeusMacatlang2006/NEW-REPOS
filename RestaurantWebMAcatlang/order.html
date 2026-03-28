@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <nav class="navbar">
+        <div class="nav-container">
+            <img src="Mang_Inasal.svg.png" class="image">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="maincourse.html" class="nav-link">Main Course</a>
+                </li>
+                <li class="nav-item">
+                    <a href="drinks.html" class="nav-link">Drinks</a>
+                </li>
+                <li class="nav-item">
+                    <a href="desserts.html" class="nav-link">Desserts</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    <h1 class="title">🍴 Self-Service Kiosk</h1>
+
+    <div class="age-section">
+        <label>Enter Age:</label>
+        <input type="number" id="ageInput" min="0">
+        <p id="seniorStatus"></p>
+    </div>
+
+
+    <h2 class="category-title">🍗 Main Course</h2>
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="Pecho-Large-PM2.webp" alt="Chicken Inasal">
+            </div>
+            <h3>Chicken Inasal</h3>
+            <p>₱150</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="150">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="pork-bbq-400x255-2.png" alt="Pork BBQ">
+            </div>
+            <h3>Pork BBQ</h3>
+            <p>₱180</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="180">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="Bangus-Sisig.webp" alt="Bangus Sisig">
+            </div>
+            <h3>Bangus Sisig</h3>
+            <p>₱130</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="130">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <h2 class="category-title">🥤 Drinks</h2>
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="image-removebg-preview (1).png" alt="Soft Drink">
+            </div>
+            <h3>Soft Drink</h3>
+            <p>₱50</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="50">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="image-removebg-preview (2).png" alt="Iced Tea">
+            </div>
+            <h3>Iced Tea</h3>
+            <p>₱60</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="60">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="image-removebg-preview (3).png" alt="Coffee">
+            </div>
+            <h3>Coffee</h3>
+            <p>₱70</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="70">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <h2 class="category-title">🍰 Desserts</h2>
+    <div class="menu-grid">
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="Extra-Creamy-Halo-Halo.png" alt="Halo-Halo">
+            </div>
+            <h3>Halo - Halo</h3>
+            <p>₱90</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="90">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="Crema-de-Leche-Small.png" alt="Crema De Leche">
+            </div>
+            <h3>Crema De Leche</h3>
+            <p>₱100</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="100">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <div class="img-container">
+                <img src="buko.png" alt="Leche Flan">
+            </div>
+            <h3>Buko Pandan Halo - Halo</h3>
+            <p>₱85</p>
+            <div class="qty-box">
+                <button onclick="decreaseQty(this)">-</button>
+                <input type="number" value="0" min="0" class="qty" data-price="85">
+                <button onclick="increaseQty(this)">+</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="checkout-panel">
+        <h2>🛒 Order Summary</h2>
+        <p>Subtotal: ₱<span id="subtotal">0.00</span></p>
+        <p>Discount (12%): ₱<span id="discount">0.00</span></p>
+        <p class="final-total">Total: ₱<span id="total">0.00</span></p>
+        <button class="checkout-btn" onclick="computeTotal()">Checkout</button>
+    </div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

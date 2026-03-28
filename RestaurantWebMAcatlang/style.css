@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: 
+        radial-gradient(circle at center, #008000 0%, transparent 70%),
+        linear-gradient(135deg, #003500 0%, #014b01 25%, #2a1b3d 50%, #008000 75%, #008000 100%),
+        url('photoshop-logo.png') center center / 60% no-repeat,
+        linear-gradient(45deg, #000000, #008000);
+    background-size: 400% 400%, 400% 400%, auto, 400% 400%;
+    background-attachment: fixed;
+    animation: gradientShift 20s ease-in-out infinite;
+    color: #e0e0e0;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+.title {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 7%;
+}
+
+.age-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.age-section input {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
+
+
+.category-title {
+    font-size: 35px;
+    margin: 40px 0 20px 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.food-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.food-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: rgba(255,255,255,0.2);
+}
+
+
+.food-card .img-container {
+    width: 100%;
+    height: auto;         
+    overflow: hidden;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255,255,255,0.05); 
+}
+
+
+.food-card .img-container img {
+    width: 100%;
+    height: auto;         
+    object-fit: contain;  
+    display: block;
+    border-radius: 20px;
+}
+
+.qty-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.qty-box input {
+    width: 60px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+}
+
+.qty-box button {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #00c853, #00e676);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.qty-box button:hover {
+    transform: scale(1.1);
+}
+
+
+.checkout-panel {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.final-total {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ff88;
+}
+
+.checkout-btn {
+    margin-top: 20px;
+    padding: 12px 40px;
+    border-radius: 40px;
+    border: none;
+    background: gold;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    transform: scale(1.1);
+}
+.navbar {
+    background-image: url(pngtree-cartoon-styled-wooden-background-with-brown-plank-wood-texture-image_13925751.png);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;  
+    
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    
+    
+    
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    margin-left: auto;
+   
+}
+
+.nav-link {
+    
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    position: relative;
+    font-family: monospace;
+    font-size: 22px;
+    font-weight: bold;
+
+   
+  
+}
+
+
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #008000;
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+.image {
+     height: 100%;
+    max-height: 100px;  
+    width: auto;
+   margin-left: -25%;
+}
+.image1 {
+     height: 100%;
+    max-height: 400px;  
+    width: auto;
+    margin-top: 10%;
+    margin-left: 10%;
+
+}
